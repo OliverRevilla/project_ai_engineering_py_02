@@ -6,3 +6,5 @@ azure-ai-inference[opentelemetry]
 azure-search-documents 
 azure-identity
 openai
+aiohttp
+ipykernel
